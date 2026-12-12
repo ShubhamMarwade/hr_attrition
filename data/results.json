@@ -1,0 +1,152 @@
+{
+ "kpis": [
+  {
+   "headcount": 1470,
+   "attrition_pct": 16.1,
+   "avg_income": 6503.0,
+   "avg_tenure": 7.0
+  }
+ ],
+ "by_dept": [
+  {
+   "label": "Sales",
+   "n": 446,
+   "rate": 20.6
+  },
+  {
+   "label": "Human Resources",
+   "n": 63,
+   "rate": 19.0
+  },
+  {
+   "label": "Research & Development",
+   "n": 961,
+   "rate": 13.8
+  }
+ ],
+ "by_role": [
+  {
+   "label": "Sales Representative",
+   "n": 83,
+   "rate": 39.8
+  },
+  {
+   "label": "Laboratory Technician",
+   "n": 259,
+   "rate": 23.9
+  },
+  {
+   "label": "Human Resources",
+   "n": 52,
+   "rate": 23.1
+  },
+  {
+   "label": "Sales Executive",
+   "n": 326,
+   "rate": 17.5
+  },
+  {
+   "label": "Research Scientist",
+   "n": 292,
+   "rate": 16.1
+  },
+  {
+   "label": "Manufacturing Director",
+   "n": 145,
+   "rate": 6.9
+  },
+  {
+   "label": "Healthcare Representative",
+   "n": 131,
+   "rate": 6.9
+  },
+  {
+   "label": "Manager",
+   "n": 102,
+   "rate": 4.9
+  },
+  {
+   "label": "Research Director",
+   "n": 80,
+   "rate": 2.5
+  }
+ ],
+ "by_overtime": [
+  {
+   "label": "No overtime",
+   "n": 1054,
+   "rate": 10.4
+  },
+  {
+   "label": "Works overtime",
+   "n": 416,
+   "rate": 30.5
+  }
+ ],
+ "by_income": [
+  {
+   "label": "1: <3K",
+   "n": 395,
+   "rate": 28.6
+  },
+  {
+   "label": "2: 3-6K",
+   "n": 519,
+   "rate": 12.7
+  },
+  {
+   "label": "3: 6-10K",
+   "n": 275,
+   "rate": 12.0
+  },
+  {
+   "label": "4: 10K+",
+   "n": 281,
+   "rate": 8.9
+  }
+ ],
+ "by_tenure": [
+  {
+   "label": "1: 0-1 yrs",
+   "n": 215,
+   "rate": 34.9
+  },
+  {
+   "label": "2: 2-4 yrs",
+   "n": 365,
+   "rate": 18.1
+  },
+  {
+   "label": "3: 5-9 yrs",
+   "n": 524,
+   "rate": 11.1
+  },
+  {
+   "label": "4: 10+ yrs",
+   "n": 366,
+   "rate": 10.4
+  }
+ ],
+ "by_age": [
+  {
+   "label": "1: Under 30",
+   "n": 326,
+   "rate": 27.9
+  },
+  {
+   "label": "2: 30-39",
+   "n": 622,
+   "rate": 14.3
+  },
+  {
+   "label": "3: 40-49",
+   "n": 349,
+   "rate": 9.7
+  },
+  {
+   "label": "4: 50+",
+   "n": 173,
+   "rate": 13.3
+  }
+ ]
+}
